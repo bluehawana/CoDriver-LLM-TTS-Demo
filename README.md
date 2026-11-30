@@ -7,6 +7,8 @@ This is not a voice assistant bolted onto a cockpit. It is not Alexa, not Google
 **In a hurry?** [Watch the demo](#watch-the-demo) (10 min) · [Architecture](#architecture) · [How it's built](#how-its-built) · [About the source code](#about-the-source-code)
 
 > This is the demo repository: the recording, the slides and a description of how the system works. The source code is private and **can be reviewed on request** — see [About the source code](#about-the-source-code). This project belongs to Harvad Li. You may view it, but nothing here may be used without the owner's written permission — see [Ownership and use](#ownership-and-use).
+>
+> **Context:** the demo and slides were presented inside Volvo Group in October 2026 as an internal innovation project, in meetings with Volvo Group colleagues, while the author worked there as a consultant (Digital Technology & Operations). The slides are kept as presented. Co-Driver is an independent prototype: it is not an official Volvo product and is not endorsed by Volvo Group.
 
 | | |
 |---|---|
@@ -40,9 +42,13 @@ On screen: the truck's Android Automotive head unit (left), the haulier's Fleet 
 
 Chapter times are from the recording's auto-generated chapters.
 
+The service-wiki pages, claim codes, contracts and fleet in the demo are **illustrative examples written for the demo**, not Volvo internal content.
+
 ## Why this project
 
-**The signal.** America's largest electric-truck order — 2,500 trucks — went to Tesla, with Volvo second. Tesla won on intelligence; we competed on range, with a cab that isn't smart. The shift to intelligent commercial vehicles is happening now.
+_The pitch as presented inside Volvo Group in October 2026._
+
+**The signal.** America's largest electric-truck order — 2,500 trucks, the ZET SCALE order of September 2026 — named Tesla as the primary manufacturer; Volvo Trucks North America was one of three secondary options ([FreightWaves](https://freightwaves.com/news/tesla-semi-zet-scale-2500-truck-order)). Tesla won on intelligence; we competed on range, with a cab that isn't smart. The shift to intelligent commercial vehicles is happening now.
 
 **The crossroad.** Powertrain, gearbox and engine are still Volvo's edge, and we keep them. But the next decade is won on the software around the truck, not only the powertrain under it. The cab is the new battlefield: leather, logos and lights don't beat Tesla Semi or Sany. Intelligent, informative software does.
 
@@ -149,7 +155,7 @@ Every request takes the same path: speech → text → LLM → tools → action 
 | **Vehicle — the thin client** | Android Automotive OS 15 (AOSP) · Kotlin app with a WebView UI · ExoPlayer audio · on-device wake word · Spotify App Remote SDK · Google Maps intents |
 | **Speech in, speech out** | Whisper large-v3-turbo for speech-to-text in any language · server-side text-to-speech to WAV — the cab only records and plays |
 | **LLM — the brain** | Gemma 4 12B on Ollama for the agent and tool calling, benchmarked against larger and rival models · a small Qwen model on MLX as failover · nomic-embed for the knowledge base · OpenAI-compatible, so any model can be swapped in |
-| **Cloud — three agents, one record** | Python FastAPI · the Co-Driver agent loop · ClaimBot and Fleet Manager chat agents on the same plate-keyed record · fleet dashboard · official APIs only: Google Maps, Spotify, Open-Meteo, Yahoo Finance, Nominatim/OSRM, DuckDuckGo |
+| **Cloud — three agents, one record** | Python FastAPI · the Co-Driver agent loop · ClaimBot and Fleet Manager chat agents on the same plate-keyed record · fleet dashboard · public APIs and open services: Google Maps, Spotify, Open-Meteo, Yahoo Finance, Nominatim/OSRM, DuckDuckGo |
 | **Development platform** | MacBook Pro M5 Max 128 GB running the LLMs locally · Android Studio with the Automotive emulator · Claude Code as AI pair-programmer · every demo run logged, every turn timed |
 
 ## How it's built
@@ -184,7 +190,9 @@ The system has two halves: a thin app on the truck's head unit, and a backend wh
 - [x] Tyre-lamp story end to end: explain, reset steps, three choices, workshop booked
 - [x] Customer change delivered to the cab and re-routed
 - [ ] Real inbound customer channel (mail or portal) instead of the demo's scripted one
-- [ ] Real telemetry feed in place of the scenario fleet
+- [ ] Real telemetry feed in place of the scenario fleet (rFMS 4.0, the ACEA standard Volvo Connect uses)
+- [ ] Truck routing (height, weight and length limits) in place of car routing
+- [ ] Running on Volvo's own head-unit software, with the wheel's push-to-talk button
 - [ ] Pilot on real trucks
 
 ## About the source code
