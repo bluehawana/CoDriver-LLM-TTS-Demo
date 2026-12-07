@@ -20,7 +20,11 @@ This is not a voice assistant bolted onto a cockpit. It is not Alexa, not Google
 
 ## Watch the demo
 
-One shift on the E20, three agents, about 10 minutes. Click the picture to play it on Google Drive (no sign-in needed):
+One shift on the E20, three agents. Press play for the 3-minute cut:
+
+https://github.com/user-attachments/assets/76daace9-fc5c-4354-a54c-8e7330f33ec8
+
+The full recording is about 10 minutes. Click the picture to play it on Google Drive (no sign-in needed):
 
 [![Play the Co-Driver demo: Co-Driver in the cab, Fleet Manager and ClaimBot side by side](./docs/img/demo-play.jpg)](https://drive.google.com/file/d/1u1qIA6HCn9VLD2NqWwFMMV02MR_s5Lue/view?usp=sharing)
 
