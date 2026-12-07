@@ -4,7 +4,7 @@
 
 This is not a voice assistant bolted onto a cockpit. It is not Alexa, not Google Assistant, not phone mirroring. It is Volvo's own system, built in-house end to end: the driver says **"Hello Volvo"** and just talks, and the fleet office and the customer are already in the loop.
 
-**In a hurry?** [Watch the demo](#watch-the-demo) (10 min) · [Architecture](#architecture) · [How it's built](#how-its-built) · [About the source code](#about-the-source-code)
+**In a hurry?** [Watch the demo](https://bluehawana.com/codriver/demo/) (3 min) · [Architecture](#architecture) · [How it's built](#how-its-built) · [About the source code](#about-the-source-code)
 
 > This is the demo repository: the recording, the slides and a description of how the system works. The source code is private and **can be reviewed on request** — see [About the source code](#about-the-source-code). This project belongs to Harvad Li. You may view it, but nothing here may be used without the owner's written permission — see [Ownership and use](#ownership-and-use).
 >
@@ -20,15 +20,10 @@ This is not a voice assistant bolted onto a cockpit. It is not Alexa, not Google
 
 ## Watch the demo
 
-One shift on the E20, three agents. Press play for the 3-minute cut:
+One shift on the E20, three agents. **[Watch the demo](https://bluehawana.com/codriver/demo/)**: the 3-minute cut plays in your browser, with the full 10-minute recording one click away. No sign-in needed.
 
-https://github.com/user-attachments/assets/76daace9-fc5c-4354-a54c-8e7330f33ec8
+[![Play the Co-Driver demo: Co-Driver in the cab, Fleet Manager and ClaimBot side by side](./docs/img/demo-play.jpg)](https://bluehawana.com/codriver/demo/)
 
-The full recording is about 10 minutes. Click the picture to play it on Google Drive (no sign-in needed):
-
-[![Play the Co-Driver demo: Co-Driver in the cab, Fleet Manager and ClaimBot side by side](./docs/img/demo-play.jpg)](https://drive.google.com/file/d/1u1qIA6HCn9VLD2NqWwFMMV02MR_s5Lue/view?usp=sharing)
-
-- **Watch** — [the recording on Google Drive](https://drive.google.com/file/d/1u1qIA6HCn9VLD2NqWwFMMV02MR_s5Lue/view?usp=sharing), full quality; or [a smaller copy in this repo](./docs/media/co-driver-three-agents-demo.mp4) (14 MB).
 - **Slides** — [open them in your browser](https://bluehawana.com/codriver/slides/); arrow keys to navigate. Everything on the slides is also written out below.
 
 On screen: the truck's Android Automotive head unit (left), the haulier's Fleet Manager desk (right) and Volvo Group's ClaimBot (bottom). Every hand-off between them is a real agent turn.
